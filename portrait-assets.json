@@ -10,8 +10,8 @@
     "config": "20261217215615",
     "base_revision": "01f550a765afd47ee9837b3a0feaa7658c6e0fe6",
     "default_version": "20261218170050",
-    "model_version": "20261217231750",
-    "verification_sha256": "c683de382ec35763c57022af9c86c8b356929154cf31bad948018164ce6e43bb"
+    "model_version": "unavailable",
+    "verification_sha256": "b4ae54efdf77e8c4ae284bc8fd148894a016fafcd7202f8779f701385431415a"
   },
   "entries": {}
 }
