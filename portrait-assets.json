@@ -7,11 +7,11 @@
     "tree": null
   },
   "source": {
-    "config": "20261217215615",
-    "base_revision": "01f550a765afd47ee9837b3a0feaa7658c6e0fe6",
-    "default_version": "20261218170050",
-    "model_version": "20261217231750",
-    "verification_sha256": "dac88ccf055128d900040df1e0793684f251160d96ba38ec33dd015775128190"
+    "config": "20261224220048",
+    "base_revision": "8731a6f7f1332d0dbc12e6fb1ac17a6985bf2184",
+    "default_version": "20261224220004",
+    "model_version": "20261224171547",
+    "verification_sha256": "cc966d084327dfe7c0d27bf6807ba3272dad00a3245b15820ac637f4e1aceed8"
   },
   "entries": {
     "19": {
