@@ -8,10 +8,10 @@
   },
   "source": {
     "config": "20261231123228",
-    "base_revision": "e9b9c38a25ceed79dd63dd23beed317c3d6e9148",
-    "default_version": "20261230235853",
-    "model_version": "20261231113040",
-    "verification_sha256": "3e36af72070c47d003ce8fd6dadda97e04739f2034890ae882a1ddd2a5912ade"
+    "base_revision": "93b6b23331782fe6b60106ed795d1b728852d2f6",
+    "default_version": "20261231164832",
+    "model_version": "20261231190350",
+    "verification_sha256": "bfd041053febcca9ff145c97246823ddc8223308b477c726fb3c0be26386ecb2"
   },
   "entries": {
     "319": {
